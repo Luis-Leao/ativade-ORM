@@ -1,0 +1,7 @@
+target/
+*.class
+pokedex.mv.db
+pokedex.trace.db
+.idea/
+*.iml
+.vscode/
